@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/users",
+    "queryParameters": {
+      "gender": { "equalTo": "unknown" }
+    }
+  },
+  "response": {
+    "status": 422,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "error": "Unprocessable Entity",
+      "message": "gender value is not valid. Allowed: male, female"
+    }
+  }
+}
