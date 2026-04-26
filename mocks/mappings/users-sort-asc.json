@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/users",
+    "queryParameters": {
+      "sortBy": { "equalTo": "age" },
+      "order":  { "equalTo": "asc" }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": [
+      { "id": 2, "name": "Bob",     "age": 25, "gender": "male"   },
+      { "id": 1, "name": "Alice",   "age": 30, "gender": "female" },
+      { "id": 3, "name": "Charlie", "age": 30, "gender": "male"   }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/users",
+    "queryParameters": {
+      "age": { "equalTo": "30" }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": [
+      { "id": 1, "name": "Alice",   "age": 30, "gender": "female" },
+      { "id": 3, "name": "Charlie", "age": 30, "gender": "male"   }
+    ]
+  }
+}
